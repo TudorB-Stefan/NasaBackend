@@ -1,0 +1,17 @@
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/bin/Debug/net9.0/NasaBackend.Infrastructure.deps.json
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/bin/Debug/net9.0/NasaBackend.Infrastructure.runtimeconfig.json
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/bin/Debug/net9.0/NasaBackend.Infrastructure.dll
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/bin/Debug/net9.0/NasaBackend.Infrastructure.pdb
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/bin/Debug/net9.0/NasaBackend.Core.dll
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/bin/Debug/net9.0/NasaBackend.Core.pdb
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.csproj.AssemblyReference.cache
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.AssemblyInfoInputs.cache
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.AssemblyInfo.cs
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.csproj.CoreCompileInputs.cache
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBack.D3A8B54D.Up2Date
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.dll
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/refint/NasaBackend.Infrastructure.dll
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.pdb
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/NasaBackend.Infrastructure.genruntimeconfig.cache
+/home/stefan/NasaBackend/NasaBackend.Infrastructure/obj/Debug/net9.0/ref/NasaBackend.Infrastructure.dll
